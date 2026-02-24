@@ -29,10 +29,10 @@ export default function Navbar() {
         <motion.nav
             initial={{ y: -80, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] }}
+            transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] as [number, number, number, number] }}
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled
-                    ? 'dark:bg-slate-950/80 bg-white/80 backdrop-blur-xl border-b dark:border-indigo-500/20 border-slate-200 shadow-lg dark:shadow-indigo-500/10'
-                    : 'bg-transparent'
+                ? 'dark:bg-slate-950/80 bg-white/80 backdrop-blur-xl border-b dark:border-indigo-500/20 border-slate-200 shadow-lg dark:shadow-indigo-500/10'
+                : 'bg-transparent'
                 }`}
         >
             <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
@@ -79,8 +79,8 @@ export default function Navbar() {
                                 layout
                                 transition={{ type: 'spring', stiffness: 600, damping: 35 }}
                                 className={`w-5 h-5 rounded-full flex items-center justify-center shadow-md ${theme === 'dark'
-                                        ? 'ml-auto bg-gradient-to-br from-indigo-400 to-cyan-400'
-                                        : 'ml-0 bg-gradient-to-br from-amber-400 to-orange-400'
+                                    ? 'ml-auto bg-gradient-to-br from-indigo-400 to-cyan-400'
+                                    : 'ml-0 bg-gradient-to-br from-amber-400 to-orange-400'
                                     }`}
                             >
                                 <AnimatePresence mode="wait">
